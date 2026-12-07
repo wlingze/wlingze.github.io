@@ -3,9 +3,6 @@ name: Deploy GitHub Pages
 on:
   push:
     branches: [master]
-  schedule:
-    # Refresh the project and pull-request data once a day, then rebuild.
-    - cron: '23 1 * * *'
   workflow_dispatch:
 
 permissions:
